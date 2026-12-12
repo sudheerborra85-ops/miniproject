@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Information Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #087f8c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #064e5b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 35px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #087f8c;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .card h3 {
+            color: #087f8c;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        form {
+            background-color: white;
+            padding: 25px;
+            max-width: 400px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #087f8c;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #064e5b;
+        }
+
+        footer {
+            background-color: #064e5b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HEALTHCARE INFORMATION</h1>
+        <p>Your Health, Our Priority</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Healthcare</h2>
+        <p>
+            Good health is the key to a happy life.
+            Learn about healthcare, healthy food,
+            fitness and disease prevention.
+        </p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Our website provides useful health information
+            to help people understand the importance of
+            physical and mental well-being.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Our Healthcare Services</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>General Checkup</h3>
+                <p>Regular health checkups help identify
+                health problems early.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nutrition</h3>
+                <p>Learn about healthy food and
+                balanced diet habits.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fitness</h3>
+                <p>Exercise regularly to maintain
+                a healthy body.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mental Health</h3>
+                <p>Take care of your mental health
+                and reduce stress.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="tips">
+        <h2>Healthy Lifestyle Tips</h2>
+        <p>1. Drink enough water every day.</p>
+        <p>2. Eat fresh fruits and vegetables.</p>
+        <p>3. Exercise regularly.</p>
+        <p>4. Sleep for 7-9 hours.</p>
+        <p>5. Maintain personal hygiene.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <select required>
+                <option value="">Select Your Subject</option>
+                <option>General Health</option>
+                <option>Nutrition</option>
+                <option>Fitness</option>
+            </select>
+
+            <textarea placeholder="Enter Your Message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Healthcare Information Website</p>
+        <p>Stay Healthy | Stay Happy</p>
+    </footer>
+
+</body>
+</html>
